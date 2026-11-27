@@ -1,9 +1,24 @@
 [submodule "physics/Radiation/RRTMGP/rte-rrtmgp"]
   path = physics/Radiation/RRTMGP/rte-rrtmgp
-  url = https://github.com/NCAR/rte-rrtmgp
+# url = https://github.com/NCAR/rte-rrtmgp
 # branch = main
-  branch = release/ufs_hafv2.2
-[submodule "physics/MP/TEMPO/TEMPO"]
-  path = physics/MP/TEMPO/TEMPO
+# branch = v1.9.3
+# branch = release/ufs_hafv2.2
+  url = https://github.com/hafs-community/rte-rrtmgp
+  branch = feature/hafsv2p3p1_sync
+[submodule "physics/MP/TEMPO/tempo_v3"]
+  path = physics/MP/TEMPO/tempo_v3
   url = https://github.com/NCAR/TEMPO
   branch = main
+[submodule "physics/SFC_Layer/MYNN/MYNN"]
+  path = physics/SFC_Layer/MYNN/MYNN
+  url = https://github.com/NCAR/MYNN-SFC
+  branch = ccpp/dev
+[submodule "physics/CONV/C3"]
+  path = physics/CONV/C3
+  url = https://github.com/ufs-community/c3
+  branch = main
+[submodule "physics/PBL/MYNN_EDMF/MYNN-EDMF"]
+  path = physics/PBL/MYNN_EDMF/MYNN-EDMF
+  url = https://github.com/NCAR/MYNN-EDMF
+  branch = release-v6.1.1
