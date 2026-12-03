@@ -169,7 +169,7 @@ contains
 !=================================================================================================================
 !     level 1 subroutine 'cu_ntiedkte_run'
       subroutine cu_ntiedtke_run(pu,pv,pt,pqv,ntqv,tdi,qvdi,pqvf,ptf,clw,poz,pzz,prsl,prsi,pomg, &
-                                 evap,hfx,zprecc,lmask,lq,km,dt,dx,kbot,ktop,kcnv, &
+                                 evap,hfx,zprecc,lmask,scale_fac_opt,lq,km,dt,dx,kbot,ktop,kcnv, &
                                  ktrac,ud_mf,dd_mf,dt_mf,cnvw,cnvc,icu_zoentr,ten_t,ten_u,ten_v,ten_q,dclw_i,dclw_l,errmsg,errflg)
 !=================================================================================================================
 !  this is the interface between the model and the mass flux convection module
