@@ -5,7 +5,7 @@
 # branch = v1.9.3
 # branch = release/ufs_hafv2.2
   url = https://github.com/hafs-community/rte-rrtmgp
-  branch = feature/hafsv2p3p1_sync
+  branch = feature/hafsv2p3p1_baseline
 [submodule "physics/MP/TEMPO/tempo_v3"]
   path = physics/MP/TEMPO/tempo_v3
   url = https://github.com/NCAR/TEMPO
